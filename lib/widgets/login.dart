@@ -67,7 +67,7 @@ class login extends StatelessWidget {
             SizedBox(height: 15),
             Center(
               child: Text(
-                "I am a junier flutter developer ,now \ni am working on login page",
+                "I IK-HAQ a junier flutter developer ,now \ni am working on login page",
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16,

@@ -6,7 +6,7 @@ class Signup extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          "Log In",
+          "SignUp",
           style: TextStyle(
             fontFamily: "Rubik Regular",
             fontSize: 30,
@@ -56,7 +56,7 @@ class Signup extends StatelessWidget {
             SizedBox(height: 20),
             Center(
               child: Text(
-                "Log In",
+                "SignUp",
                 style: TextStyle(
                   fontSize: 24,
                   fontFamily: "Rubik Medium",
@@ -67,7 +67,7 @@ class Signup extends StatelessWidget {
             SizedBox(height: 15),
             Center(
               child: Text(
-                "I am a junier flutter developer ,now \ni am working on login page",
+                "I Ik-HAQ a junier flutter developer ,now \ni am working on SignUp page",
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16,
